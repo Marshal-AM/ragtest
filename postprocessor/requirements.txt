@@ -1,0 +1,6 @@
+pymongo
+openai
+python-dotenv
+loguru
+fastapi
+uvicorn
